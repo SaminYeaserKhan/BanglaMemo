@@ -1,0 +1,40 @@
+# BanglaMemo
+
+An expense tracker for people in Bangladesh that turns photos of receipts (handwritten Bangla or printed English) into a record of what they spent.
+
+## Language
+
+### Spending
+
+**Expense**:
+One purchase the user made: one amount, in one **Currency**, on one date, at one **Store**, in one **Category**. Only confirmed Expenses count in summaries.
+_Avoid_: Transaction, purchase, spend, entry
+
+**Line Item**:
+One row of an **Expense**: what was bought, how many, and at what price. Optional: present when the Expense came from a **Receipt**, usually absent otherwise.
+_Avoid_: Item, product, row
+
+**Category**:
+The kind of spending an **Expense** belongs to (e.g. Groceries, Clothing). Every Expense has exactly one.
+_Avoid_: Tag, type, label
+
+**Store**:
+The shop or business an **Expense** was paid to, as named on the **Receipt** or by the user.
+_Avoid_: Shop, merchant, vendor, seller
+
+**Currency**:
+The money an **Expense** was paid in: Bangladeshi Taka (৳, BDT) or US Dollar ($, USD).
+
+### Capture
+
+**Receipt**:
+The paper slip a **Store** gives for a purchase, and the photo of it the user takes.
+_Avoid_: Memo, bill, invoice, slip
+
+**Scan**:
+Reading one **Receipt** photo to propose a **Draft**.
+_Avoid_: OCR, extraction, upload
+
+**Draft**:
+A proposed **Expense** that the user has not confirmed yet. It comes from a **Scan** (and later from voice entry); the user checks and corrects it, and confirming it creates the Expense.
+_Avoid_: Pending expense, suggestion, unconfirmed expense
