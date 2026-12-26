@@ -25,3 +25,12 @@ Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-
 ### Domain docs
 
 Single-context: `GLOSSARY.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Working agreement
+
+The owner is learning end-to-end development and has not hand-coded much; about 10 hours a week go into this project.
+
+- Work in small tickets, test-first (`/tdd`).
+- Every pull request explains, in plain language, what changed and why; the owner reviews each one before it merges.
+- When a new concept comes up (APIs, migrations, authentication, ...), offer a short `/teach` session before relying on it.
+- Leave small, well-scoped pieces for the owner to write by hand, with hints.
