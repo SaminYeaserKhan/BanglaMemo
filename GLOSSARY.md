@@ -36,7 +36,7 @@ Reading one **Receipt** photo to propose a **Draft**.
 _Avoid_: OCR, extraction, upload
 
 **Draft**:
-A proposed **Expense** that the user has not confirmed yet. It comes from a **Scan** (and later from voice entry); the user checks and corrects it, and confirming it creates the Expense.
+A proposed **Expense** that the user has not confirmed yet. It comes from a **Scan** (and later from voice entry); the user checks and corrects it, and confirming it creates the Expense. A Draft stays until it is confirmed or discarded; it never expires.
 _Avoid_: Pending expense, suggestion, unconfirmed expense
 
 ### People
@@ -46,11 +46,11 @@ A person with their own sign-in. Their personal **Expenses** are visible only to
 _Avoid_: Account, customer, profile
 
 **Household**:
-A group of **Users** who share spending, such as a family. Its **Expenses** are visible to, and editable by, all its **Members**. Costs are never split or settled between Members.
+A group of **Users** who share spending, such as a family. Its **Expenses** are visible to, and editable by, all its **Members**, who are all equal. Costs are never split or settled between Members. A Household ends, with its Expenses, when its last Member leaves.
 _Avoid_: Family, group, shared account, team
 
 **Member**:
-A **User** who belongs to a **Household**.
+A **User** who belongs to a **Household**. When a Member leaves, the Expenses they paid stay in the Household, with the **Payer** shown as a former Member.
 _Avoid_: Participant, housemate
 
 **Payer**:
