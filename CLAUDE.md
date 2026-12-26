@@ -4,13 +4,16 @@
 
 BanglaMemo started as a digital image processing project: a small Bangla/English receipt OCR dataset (`Dataset_PaddleOCR/`, `Labeled_CSV/`, `merged_labels.csv`) plus the scripts that prepare, augment, validate and merge it. See `README.md` and `Project_Report.md`.
 
-The goal now is to build an end-to-end SaaS expense tracker on top of it:
+The goal now is to build an end-to-end SaaS money tracker on top of it:
 
-- **Receipt capture**: users photograph receipts, from handwritten Bangla receipts at roadside shops to printed English supermarket receipts, and the app turns them into expenses.
-- **Voice entry** (planned): users say what they spent in Bangla, English or a mix, and the app creates the transactions.
-- **Ask about expenses** (planned): users ask an AI assistant questions about their spending.
+- **Dictation** (first release, the main feature): users say what they spent or earned, in Bangla, English or a mix, and the app records it, asking only when something is unclear.
+- **Income, budgets and savings**: income tracking (optional per user), monthly budgets, savings goals.
+- **Households**: shared spending for families.
+- **Ask about your money** (later): questions to an AI assistant about spending.
+- **Receipt scanning** (later): photos of handwritten Bangla or printed English receipts.
+- **Business section** (much later, separate context): bookkeeping ledgers for small and large businesses.
 
-The aim is to build it properly: a roadmap, architecture and system design, and engineering best practices throughout.
+The aim is to build it properly: a roadmap, architecture and system design, and engineering best practices throughout. Vocabulary is in `GLOSSARY.md`; decisions are in `docs/adr/`.
 
 ## Agent skills
 
